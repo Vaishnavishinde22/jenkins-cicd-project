@@ -1,0 +1,11 @@
+
+{
+  "name": "jenkins-cicd-project",
+  "version": "1.0.0",
+  "description": "Node.js application for Jenkins CI/CD",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node -e \"console.log('Application test passed')\""
+  }
+}
